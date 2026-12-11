@@ -4,11 +4,11 @@ Rows follow the original numbering (1–84). Book 1 (Op. 30) holds Nos. 1–42 a
 
 The Beethoven 21 numbers assume Kann numbers the études 1–21 in original order. (Will verify this later.)
 
-| Original | Book | Key | Bülow 50 | Bülow 60 | Beethoven 21 | Notes
+| Original | Book | Key | Bülow 50 | Bülow 60 | Beethoven 21 | Notes |
 |---|---|---|---|---|---|---|
 | 1 | 1 | C major | 1 | 1 | 1 | |
 | 2 | 1 | E minor | 19 | | 2 | |
-| 3 | 1 | D major | 6 | 7 | 3 | Bülow transcribed to D♭ major |
+| 3 | 1 | D major | 6 | 7 | 3 | Bülow transposed to D♭ major |
 | 4 | 1 | | | | 4 | |
 | 5 | 1 | | | | 5 | |
 | 6 | 1 | A minor | – | 5 | 6 | |
