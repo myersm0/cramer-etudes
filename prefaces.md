@@ -1,5 +1,7 @@
 # Prefaces and background
 
+These summaries were written with AI assistance from the editions and other sources listed in the [README](README.md#sources). Unlike the annotations in [etudes.md](etudes.md), they are not direct translations.
+
 ## Editions
 
 The editions are those of Hans von Bülow (the 50 and the 60), Hans Kann (Beethoven's 21) and Julius Knorr, plus the first edition. Full citations are in the [README](README.md#sources). The Longo preface summarized below comes from Alessandro Longo's revision of the Bülow 60 (Milan: Curci, 1946).

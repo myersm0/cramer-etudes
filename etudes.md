@@ -1,6 +1,6 @@
 # Notes on individual études
 
-Each entry gives the étude's number in each edition. The editors' annotations follow, translated, paraphrased or summarized. Numbering follows the original Op. 30 and Op. 40 (Nos. 1–84) unless otherwise stated. Fingerings are given in continental numbering (thumb = 1); Knorr's English fingering has been converted.
+Each entry gives the étude's number in each edition. The editors' annotations follow, translated directly. Numbering follows the original Op. 30 and Op. 40 (Nos. 1–84) unless otherwise stated. Fingerings are given in continental numbering (thumb = 1); Knorr's English fingering has been converted.
 
 Sources are given in the [README](README.md#sources).
 
