@@ -1,6 +1,6 @@
 # Prefaces and background
 
-These summaries were written with AI assistance from the editions and other sources listed in the [README](README.md#sources). Unlike the annotations in [etudes.md](etudes.md), they are not direct translations.
+These summaries were written with AI assistance from the editions and other sources listed in the [README](README.md#sources).
 
 ## Editions
 
