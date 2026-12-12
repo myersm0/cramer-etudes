@@ -34,11 +34,13 @@ Original 2 · Bülow 50: 19 · Bülow 60: 23 · Beethoven 21: 2
 
 ### Bülow
 
-*Not yet translated.*
+> This étude would be out of place as No. 2 (as in the original). The alternation between rapidly stretching and contracting the hand, and the demands placed on the weaker fingers, call for a higher degree of technical development than is assumed at No. 1. However, now that Nos. 9, 10 and 17 have come before it, the task can be accomplished without difficulty. The necessity of separate practice for the left hand need not be argued.
+
+Note: Bülow's 9, 10 and 17 are Nos. 28, 51 and 36 in the original numbering.
 
 ### Beethoven
 
-*Not yet translated.*
+> Again, the rhythmic accent is to be given evenly on the first note of each triplet. In the four opening bars the thumb holds down the root, so that the broken triad, like all the broken chords, comes through clearly. The triplet figure in the left hand is to be treated the same way, to achieve legato.
 
 ## No. 3, D major (Bülow: D♭ major)
 
@@ -46,11 +48,13 @@ Original 3 · Bülow 50: 6 · Bülow 60: 7 · Beethoven 21: 3
 
 ### Bülow
 
-*Not yet translated.*
+> 1. The seeming insignificance of the role assigned to the left hand in this étude should not tempt one into believing it exempt from the prescription given in No. 1 for studying hands separately. On the contrary, applying it will, precisely here, stimulate musical interest in the piece and thereby indirectly benefit the playing of the right hand.
+>
+> 2. A partial change to Cramer's fingering (which at first sight may perhaps seem convenient) seemed necessary to the editor (as in many other places), in order to give the neglected "fourth" finger every possible opportunity for individual development. A model hand position depends essentially on this emancipation of the fourth finger.
 
 ### Beethoven
 
-*Not yet translated.*
+> The melody lies in the third note of each group, almost throughout; but the rhythmic accent is to be given evenly on the first note. For the sake of legato, the finger stays down on this accented note.
 
 ## No. 6, A minor
 
