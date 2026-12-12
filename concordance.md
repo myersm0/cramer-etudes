@@ -6,6 +6,8 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 
 The same concordance is also available as CSV files, one per edition: [original.csv](csv/original.csv), [bulow_50.csv](csv/bulow_50.csv), [bulow_60.csv](csv/bulow_60.csv) and [beethoven_21.csv](csv/beethoven_21.csv). Each is sorted by its own edition's numbering and gives the key as printed in that edition, so someone playing from one edition can look up an étude's number in the others. They are generated from this file by `scripts/export_csv.sh`.
 
+Full citations are given in the [README](README.md#sources).
+
 | Original | Book | Key | Tempo | Bülow 50 | Bülow 60 | Beethoven 21 | Notes |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 | C major | Allegro | 1 | 1 | 1 | |
