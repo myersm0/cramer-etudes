@@ -32,11 +32,7 @@ Original 1 · Bülow 50: 1 · Bülow 60: 1 · Beethoven 21: 1
 
 Original 2 · Bülow 50: 19 · Bülow 60: 23 · Beethoven 21: 2
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -48,11 +44,7 @@ Original 2 · Bülow 50: 19 · Bülow 60: 23 · Beethoven 21: 2
 
 Original 3 · Bülow 50: 6 · Bülow 60: 7 · Beethoven 21: 3
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -64,7 +56,7 @@ Original 3 · Bülow 50: 6 · Bülow 60: 7 · Beethoven 21: 3
 
 Original 6 · Bülow 60: 5 · Beethoven 21: 6
 
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -76,11 +68,7 @@ Original 6 · Bülow 60: 5 · Beethoven 21: 6
 
 Original 12 · Bülow 50: 3 · Bülow 60: 3 · Beethoven 21: 12
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -92,11 +80,7 @@ Original 12 · Bülow 50: 3 · Bülow 60: 3 · Beethoven 21: 12
 
 Original 13 · Bülow 50: 4 · Bülow 60: 4 · Beethoven 21: 13
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -108,11 +92,7 @@ Original 13 · Bülow 50: 4 · Bülow 60: 4 · Beethoven 21: 13
 
 Original 16 · Bülow 50: 7 · Bülow 60: 8 · Beethoven 21: 16
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -124,11 +104,7 @@ Original 16 · Bülow 50: 7 · Bülow 60: 8 · Beethoven 21: 16
 
 Original 18 · Bülow 50: 15 · Bülow 60: 19 · Beethoven 21: 18
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -140,11 +116,7 @@ Original 18 · Bülow 50: 15 · Bülow 60: 19 · Beethoven 21: 18
 
 Original 22 · Bülow 50: 5 · Bülow 60: 6
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -152,11 +124,7 @@ Original 22 · Bülow 50: 5 · Bülow 60: 6
 
 Original 24 · Bülow 50: 14 · Bülow 60: 18 · Beethoven 21: 24
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -168,11 +136,7 @@ Original 24 · Bülow 50: 14 · Bülow 60: 18 · Beethoven 21: 24
 
 Original 33 · Bülow 50: 13 · Bülow 60: 17
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -180,11 +144,7 @@ Original 33 · Bülow 50: 13 · Bülow 60: 17
 
 Original 43 · Bülow 50: 8 · Bülow 60: 10
 
-### Bülow 50
-
-*Not yet translated.*
-
-### Bülow 60
+### Bülow
 
 *Not yet translated.*
 
@@ -192,10 +152,7 @@ Original 43 · Bülow 50: 8 · Bülow 60: 10
 
 Original 56 · Bülow 50: 16 · Bülow 60: 20
 
-### Bülow 50
+### Bülow
 
 *Not yet translated.*
 
-### Bülow 60
-
-*Not yet translated.*
