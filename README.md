@@ -1,6 +1,6 @@
 # cramer-études
 
-Notes on J. B. Cramer's études for piano, op. 30 and op. 40, collected from the editions by Bülow, Beethoven (via Schindler and Kann), Longo, Knorr and others. The aim is to gather, in English, what these editors say about each étude. This can include practice advice, fingering, tempo, etc.
+Notes on J. B. Cramer's études for piano, op. 30, op. 40 and op. 81, collected from the editions by Bülow, Beethoven (via Schindler and Kann), Longo, Knorr and others. The aim is to gather, in English, what these editors say about each étude. This can include practice advice, fingering, tempo, etc.
 
 ## Why?
 I'm fond of Bülow's edition of 50 selected études, and I use it as my main playing edition. Bülow's lengthy preface and annotations are in German -- that's fine for me because I can read German. But there are two problems:
@@ -25,6 +25,8 @@ Each edition has a short name, which the other files use to refer to it. IMSLP n
 ### Editions
 
 **First edition (Erard).** J. B. Cramer, *Étude pour le piano-forté*, Nos. 1–42 and 43–84. Paris: Mlles Erard, n.d. [1804, 1807]. Plates 450, 738. Scanned by the Bibliothèque nationale de France: Gallica [bpt6k97499290](https://gallica.bnf.fr/ark:/12148/bpt6k97499290) (Nos. 1–42) and [bpt6k9749928k](https://gallica.bnf.fr/ark:/12148/bpt6k9749928k) (Nos. 43–84). IMSLP [#604601](https://imslp.org/wiki/Special:ImagefromIndex/604601) and [#604602](https://imslp.org/wiki/Special:ImagefromIndex/604602).
+
+**Op. 81 (Haslinger).** J. B. Cramer, *16 Nouvelle études pour le piano-forte*, Op. 81, Nos. 85–100. Vienna: Tobias Haslinger, n.d. Plate T.H. 4142. IMSLP [#608028](https://imslp.org/wiki/Special:ImagefromIndex/608028).
 
 **Bülow 50.** J. B. Cramer, *50 ausgewählte Clavier-Etüden in systematischer Reihenfolge*, ed. Hans von Bülow. Munich: Jos. Aibl, 1900. Plate 2077. Title and foreword in German. IMSLP [#451784](https://imslp.org/wiki/Special:ImagefromIndex/451784).
 
