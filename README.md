@@ -42,6 +42,10 @@ Each edition has a short name, which the other files use to refer to it. IMSLP n
 
 **Cappelli.** Antonietta Cappelli, "The Cramer Studies in the Project 'La ricerca diventa Arte'", on the page "Cramer's 21 Piano Études with Beethoven's Finger Exercises", lvbeethoven.org. https://www.lvbeethoven.org/cramer-21-etudes-beethoven-finger-exercises/
 
+**De Berardinis.** Giusy De Berardinis, "I 21 studi di Johann Baptist Cramer accentuati da Beethoven", giusydeberardinis.it, 7 December 2021. In Italian. An overview of Beethoven's annotations, centred on prosody. https://giusydeberardinis.it/i-21-studi-di-johann-baptist-cramer-accentuati-da-beethoven/
+
+**De Berardinis, No. 4.** Giusy De Berardinis, "«Senza rendere le lunghe puntate»: il concetto di inégalité nell'annotazione di Beethoven allo studio n. 4 di Cramer", giusydeberardinis.it, 3 April 2022. In Italian. A close reading of Beethoven's annotation to No. 4 in the light of *inégalité*. https://giusydeberardinis.it/inegalite-in-musica-nellannotazione-di-beethoven-allo-studio-n-4-di-cramer/
+
 
 ## License
 

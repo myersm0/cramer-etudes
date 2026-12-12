@@ -10,7 +10,7 @@ The original set has 84 études in two books of 42. Sixteen more, Op. 81, came l
 
 Cramer's own preface to the first edition says he wrote the studies to help the progress of those who mean to study the piano seriously. The original numbering doesn't follow any graded order of difficulty.
 
-The dates of first publication are uncertain. Antonietta Cappelli, citing Gallica, dates Book 1 to 1803. Bülow couldn't pin down the dates, but found that Breitkopf & Härtel published Book 2 in 1810. The *Allgemeine musikalische Zeitung*'s notice of it said Book 1 was already in five editions and ranked among the best études of 1805–1810. The Curci preface gives 1829 as the date of first publication, which conflicts with both.
+The dates of first publication are uncertain. Antonietta Cappelli, citing Gallica, dates Book 1 to 1803. Bülow couldn't pin down the dates, but found that Breitkopf & Härtel published Book 2 in 1810. The *Allgemeine musikalische Zeitung*'s notice of it said Book 1 was already in five editions and ranked among the best études of 1805–1810. Giusy De Berardinis gives London, 1804 for Book 1 and 1810 for Book 2, and dates the sixteen further études to 1835. The Curci preface gives 1829 as the date of first publication, which conflicts with all of these.
 
 Cramer was born on 24 February 1771 in Mannheim and died on 16 April 1858 in London, where he had lived since childhood. He studied with Clementi as a boy: 1782–84 according to Kann, 1783–84 according to Bülow. Bülow places the lessons in Vienna, while Kann's account of Cramer living in London since childhood points to London.
 
@@ -115,6 +115,8 @@ See [here](https://www.lvbeethoven.org/cramer-21-etudes-beethoven-finger-exercis
 According to Schindler, Beethoven considered these études, practised the way his remarks direct, the best preparation for playing his own works, and Beethoven's own method of playing shows through those remarks.
 
 The core of that method, as Schindler describes it, is prosody. Without first studying German prosody and the poetic feet that he claims underlie all instrumental music (iamb, trochee, dactyl, spondee), the student achieves nothing. Correct accentuation, and the distinction of long and short notes within a group, depend on that knowledge, and the right declamation of spoken verse is the model.
+
+Giusy De Berardinis's [article on the 21 études](https://giusydeberardinis.it/i-21-studi-di-johann-baptist-cramer-accentuati-da-beethoven/) (in Italian) discusses this prosodic approach further, especially the trochee and the unequal playing it leads to. Its bibliography points to further scholarship, including Newman, Rosenblum and Karydis.
 
 The rest of Schindler's statement is about why he didn't publish the remarks: he thought the purely technical fashion in piano playing of his time would have ignored them.
 
