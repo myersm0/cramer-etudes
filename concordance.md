@@ -1,8 +1,10 @@
 # Concordance
 
-Rows follow the original numbering. Book 1 (Op. 30) holds Nos. 1–42 and Book 2 (Op. 40) holds Nos. 43–84. Op. 81 continues the numbering as Nos. 85–100; only those found in an edition listed here have rows. An empty cell means not yet checked. A dash means the étude is absent from that edition. The Tempo column gives the first edition's marking, spelled as printed. Where the Bülow editions mark a different tempo, the Notes column gives it; differences only of spelling or capitalization aren't noted. Where the first edition's key hasn't been recorded directly, it is taken from the Curci table of contents, so it may be one of Bülow's transpositions. Numbering runs continuously across the two books: Book 2 No. 1 is No. 43.
+Rows follow the original numbering. Book 1 (Op. 30) contains Nos. 1–42 and Book 2 (Op. 40) holds Nos. 43–84. Op. 81 continues the numbering as Nos. 85–100; only those found in an edition listed here have rows. A dash means the étude is absent from that edition. The Tempo column gives the first edition's marking, spelled as printed. Where the Bülow editions mark a different tempo, I put that in the Notes column. Numbering runs continuously across the two books: we'll count the first étude from Book 2 as No. 43.
 
 Kann's edition of Beethoven's 21 keeps the original numbers, so its column repeats them.
+
+The same concordance is also available as CSV files, one per edition: [original.csv](csv/original.csv), [bulow_50.csv](csv/bulow_50.csv), [bulow_60.csv](csv/bulow_60.csv) and [beethoven_21.csv](csv/beethoven_21.csv). Each is sorted by its own edition's numbering and gives the key as printed in that edition, so someone playing from one edition can look up an étude's number in the others. They are generated from this file by `scripts/export_csv.sh`.
 
 | Original | Book | Key | Tempo | Bülow 50 | Bülow 60 | Beethoven 21 | Notes |
 |---|---|---|---|---|---|---|---|
@@ -89,12 +91,12 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 81 | 2 | F♯ major | Moderato assai | – | – | – | |
 | 82 | 2 | E♭ minor | Moderato | – | – | – | |
 | 83 | 2 | E♭ major | Con moto | 49 | 59 | – | Bülow: Allegro |
-| 84 | 2 | C major  | Moderato assai | 50 | 60 | – | |
+| 84 | 2 | C major | Moderato assai | 50 | 60 | – | |
 | 88 | Op. 81 | C major | Allegrissimo | – | 12 | – | |
 
 ## Bülow 60, in its own order
 
-Keys come from the table of contents of the Curci edition (rev. Longo), which shows the opening bar of each étude. A key marked (?) is uncertain. Some Curci keys may be transpositions, as with No. 7. The Bülow 60 holds the Bülow 50 in the same order, plus ten études the 50 leaves out (marked –). An original number filled in here is also in the main table. No. 12 is the only one from Op. 81 (original No. 88); all the others are from Opp. 30 and 40.
+This table is redundant with the one above, but I provide it here for convenience anyway:
 
 | Bülow 60 | Key | Original | Bülow 50 |
 |---|---|---|---|
