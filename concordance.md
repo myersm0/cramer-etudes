@@ -25,28 +25,28 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 17 | 1 | F major | Grazioso con delicatezza | – | – | – | |
 | 18 | 1 | D minor | Allegro | 15 | 19 | 18 | |
 | 19 | 1 | D major | Allegro con brio | – | – | – | |
-| 20 | 1 | E minor | Con moto | 2 | 2 | – | Bülow 60: Allegro |
+| 20 | 1 | E minor | Con moto | 2 | 2 | – | Bülow: Allegro |
 | 21 | 1 | G major | Allegro moderato | 20 | 24 | 21 | |
 | 22 | 1 | F♯ minor | Allegro moderato | 5 | 6 | – | |
-| 23 | 1 | A major | Con brio | 29 | 37 | 23 | Bülow 60: Allegro con brio |
-| 24 | 1 | D minor | Con moto | 14 | 18 | 24 | Bülow 60: Allegro |
+| 23 | 1 | A major | Con brio | 29 | 37 | 23 | Bülow: Allegro con brio |
+| 24 | 1 | D minor | Con moto | 14 | 18 | 24 | Bülow: Allegro |
 | 25 | 1 | F major | Andante cantabile sostenuto | – | – | – | |
 | 26 | 1 | B major | Moderato | – | – | – | |
 | 27 | 1 | A♭ major | Vivacissimo | – | – | 27 | |
 | 28 | 1 | C minor | Moderato | 9 | 11 | – | |
-| 29 | 1 | C major | Presto | 21 | 26 | 29 | Bülow 60: Allegretto |
-| 30 | 1 | B♭ minor (?) | Moderato con espressione | – | 44 | 30 | Bülow 60: Andante espressivo |
+| 29 | 1 | C major | Presto | 21 | 26 | 29 | Bülow: Allegretto |
+| 30 | 1 | B♭ minor (?) | Moderato con espressione | – | 44 | 30 | Bülow: Andante espressivo |
 | 31 | 1 | B♭ major | Allegro | 41 | 51 | – | |
-| 32 | 1 | D minor | Piu tosto presto | 31 | 39 | – | Bülow 60: Presto |
+| 32 | 1 | D minor | Piu tosto presto | 31 | 39 | – | Bülow: Presto |
 | 33 | 1 | D major | Vivace | 13 | 17 | – | |
-| 34 | 1 | F minor | Tempo agitato | 34 | 43 | – | Bülow 60: Molto agitato |
+| 34 | 1 | F minor | Tempo agitato | 34 | 43 | – | Bülow: Molto agitato |
 | 35 | 1 | F major | Moderato | – | 34 | – | |
 | 36 | 1 | G minor | Allegro agitato | 17 | 21 | – | |
 | 37 | 1 | B♭ major | Prestissimo | 33 | 42 | – | |
 | 38 | 1 | E♭ minor | Moderato | – | 31 | – | |
 | 39 | 1 | E♭ major | Spiritoso assai | – | – | – | |
 | 40 | 1 | E minor | Allegro comodo | 48 | 58 | – | |
-| 41 | 1 | E major | Aria moderato | 46 | 56 | 41 | Bülow 60: Arioso moderato |
+| 41 | 1 | E major | Aria moderato | 46 | 56 | 41 | Bülow: Arioso moderato |
 | 42 | 1 | C minor | Allegro moderato ma energico | 38 | 48 | – | |
 | 43 | 2 | C major | Allegro brillante | 8 | 10 | – | |
 | 44 | 2 | C minor | Allegro moderato | – | – | – | |
@@ -54,41 +54,41 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 46 | 2 | A minor | Moderato | – | – | – | |
 | 47 | 2 | A major | Allegro | – | 40 | – | |
 | 48 | 2 | F major | Moderato | – | – | – | |
-| 49 | 2 | D minor | Allegro spiritoso | 32 | 41 | – | Bülow 60: Allegro con fuoco |
+| 49 | 2 | D minor | Allegro spiritoso | 32 | 41 | – | Bülow: Allegro con fuoco |
 | 50 | 2 | B♭ major | Con moto | 40 | 50 | – | |
 | 51 | 2 | F minor | Allegro non troppo | 10 | 13 | – | |
 | 52 | 2 | F major | Presto | – | – | – | |
 | 53 | 2 | A minor | Moderato con espressione | – | – | – | |
-| 54 | 2 | C major | con brio | 26 | 33 | – | Bülow 60: Allegro con brio |
-| 55 | 2 | B minor | Molto agitato | 35 | 45 | – | Bülow 60: Allegro molto agitato |
+| 54 | 2 | C major | con brio | 26 | 33 | – | Bülow: Allegro con brio |
+| 55 | 2 | B minor | Molto agitato | 35 | 45 | – | Bülow: Allegro molto agitato |
 | 56 | 2 | D major | Allegro | 16 | 20 | – | |
 | 57 | 2 | G minor | Moderato espressivo | – | – | – | |
 | 58 | 2 | G major | Allegro non tanto | 23 | 28 | – | |
 | 59 | 2 | C minor | Presto | – | – | – | |
 | 60 | 2 | C major | Moderato assai | – | – | – | |
-| 61 | 2 | F♯ minor | Allegro Commodo | 37 | 47 | – | Bülow 60: Allegro |
-| 62 | 2 | A major | Allegro Spiritoso | 30 | 38 | – | Bülow 60: Allegro con spirito |
-| 63 | 2 | G minor | Vivace | 24 | 29 | – | Bülow 60: Allegro vivace |
+| 61 | 2 | F♯ minor | Allegro Commodo | 37 | 47 | – | Bülow: Allegro |
+| 62 | 2 | A major | Allegro Spiritoso | 30 | 38 | – | Bülow: Allegro con spirito |
+| 63 | 2 | G minor | Vivace | 24 | 29 | – | Bülow: Allegro vivace |
 | 64 | 2 | B♭ major | Maestoso energico | 25 | 32 | – | |
 | 65 | 2 | E minor | Allegro assai | 27 | 35 | – | |
 | 66 | 2 | E major | Allegro Moderato | – | – | – | |
-| 67 | 2 | F minor | Moto Agitato | 47 | 57 | – | Bülow 60: Molto agitato |
-| 68 | 2 | F major | Andante | 11 | 14 | – | Bülow 60 puts the right-hand melody on the beat; Erard staggers it |
+| 67 | 2 | F minor | Moto Agitato | 47 | 57 | – | Bülow: Molto agitato |
+| 68 | 2 | F major | Andante | 11 | 14 | – | |
 | 69 | 2 | D minor | Allegro Strepitoso | 36 | 46 | – | |
 | 70 | 2 | B♭ major | Scherzando | 42 | 52 | – | |
 | 71 | 2 | C♯ minor or E major (?) | Moderato e Sostenuto | – | – | – | |
 | 72 | 2 | A♭ major | Allegro non tanto | – | – | – | |
-| 73 | 2 | B♭ major | Allegro | 39 | 49 | – | Bülow 60 puts the right-hand melody on the beat; Erard staggers it |
+| 73 | 2 | B♭ major | Allegro | 39 | 49 | – | |
 | 74 | 2 | B♭ major or G minor (?) | Moderato | – | – | – | |
 | 75 | 2 | G major | Andante con moto | – | – | – | |
 | 76 | 2 | A minor | Moderato assai | 28 | 36 | – | |
 | 77 | 2 | D major | Andante Maestoso ed espresivo [sic] | 43 | 53 | – | |
-| 78 | 2 | G major | Allegro Spiritoso | 44 | 54 | – | Bülow 60: Allegro con spirito |
+| 78 | 2 | G major | Allegro Spiritoso | 44 | 54 | – | Bülow: Allegro con spirito |
 | 79 | 2 | C major | Allegro Scherzando | – | – | – | |
 | 80 | 2 | B♭ minor (?) | Moderato espresivo [sic] | 45 | 55 | – | |
 | 81 | 2 | F♯ major (?) | Moderato assai | – | – | – | |
 | 82 | 2 | E♭ minor (?) | Moderato | – | – | – | |
-| 83 | 2 | E♭ major | Con moto | 49 | 59 | – | Bülow 60: Allegro |
+| 83 | 2 | E♭ major | Con moto | 49 | 59 | – | Bülow: Allegro |
 | 84 | 2 | A minor (?) | Moderato assai | 50 | 60 | – | |
 | 88 | Op. 81 | C major | Allegrissimo | – | 12 | – | |
 
