@@ -12,7 +12,7 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 4 | 1 | C minor | Con moto | 22 | 27 | 4 | |
 | 5 | 1 | C major | Allegro moderato | – | 25 | 5 | |
 | 6 | 1 | A minor | vivace | – | 5 | 6 | |
-| 7 | 1 | B♭ major | Piu tosto mod. | – | 9 | 7 | |
+| 7 | 1 | B♭ major | Più tosto mod. | – | 9 | 7 | |
 | 8 | 1 | G minor | Allegro | – | – | 8 | |
 | 9 | 1 | G major | Allegro moderato | 18 | 22 | 9 | |
 | 10 | 1 | B minor | Moderato | – | 16 | – | |
@@ -20,7 +20,7 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 12 | 1 | A minor | Moderato espressivo | 3 | 3 | 12 | |
 | 13 | 1 | A major | Spiritoso | 4 | 4 | 13 | |
 | 14 | 1 | D minor | Moderato | – | – | – | |
-| 15 | 1 | E♭ major | maestoso | – | 30 | 15 | |
+| 15 | 1 | E♭ major | Maëstoso | – | 30 | 15 | |
 | 16 | 1 | F minor | Moderato con espressione | 7 | 8 | 16 | |
 | 17 | 1 | F major | Grazioso con delicatezza | – | – | – | |
 | 18 | 1 | D minor | Allegro | 15 | 19 | 18 | |
@@ -37,7 +37,7 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 29 | 1 | C major | Presto | 21 | 26 | 29 | Bülow: Allegretto |
 | 30 | 1 | B♭ minor | Moderato con espressione | – | 44 | 30 | Bülow: Andante espressivo |
 | 31 | 1 | B♭ major | Allegro | 41 | 51 | – | |
-| 32 | 1 | D minor | Piu tosto presto | 31 | 39 | – | Bülow: Presto |
+| 32 | 1 | D minor | Più tosto presto | 31 | 39 | – | Bülow: Presto |
 | 33 | 1 | D major | Vivace | 13 | 17 | – | |
 | 34 | 1 | F minor | Tempo agitato | 34 | 43 | – | Bülow: Molto agitato |
 | 35 | 1 | F major | Moderato | – | 34 | – | |
