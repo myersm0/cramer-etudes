@@ -1,6 +1,6 @@
 # Concordance
 
-Rows follow the original numbering. Book 1 (Op. 30) holds Nos. 1–42 and Book 2 (Op. 40) holds Nos. 43–84. Op. 81 continues the numbering as Nos. 85–100; only those found in an edition listed here have rows. An empty cell means not yet checked. A dash means the étude is absent from that edition. The Tempo column gives the first edition's marking, spelled as printed. Where the Bülow 60 marks a different tempo, the Notes column gives it; differences only of spelling or capitalization aren't noted. Where the first edition's key hasn't been recorded directly, it is taken from the Curci table of contents, so it may be one of Bülow's transpositions. Numbering runs continuously across the two books: Book 2 No. 1 is No. 43.
+Rows follow the original numbering. Book 1 (Op. 30) holds Nos. 1–42 and Book 2 (Op. 40) holds Nos. 43–84. Op. 81 continues the numbering as Nos. 85–100; only those found in an edition listed here have rows. An empty cell means not yet checked. A dash means the étude is absent from that edition. The Tempo column gives the first edition's marking, spelled as printed. Where the Bülow editions mark a different tempo, the Notes column gives it; differences only of spelling or capitalization aren't noted. Where the first edition's key hasn't been recorded directly, it is taken from the Curci table of contents, so it may be one of Bülow's transpositions. Numbering runs continuously across the two books: Book 2 No. 1 is No. 43.
 
 Kann's edition of Beethoven's 21 keeps the original numbers, so its column repeats them.
 
