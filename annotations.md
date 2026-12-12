@@ -18,18 +18,18 @@ Original 1 · Bülow 50: 1 · Bülow 60: 1 · Beethoven 21: 1
 >
 > 2. The teacher should insist on systematic arpeggiation, where this manner of execution is prescribed, and insist just as scrupulously on correcting that mannerism of rolling chords where it has not been explicitly marked. Allowing the slightest liberty on this point — at the start of instruction — will cause irreparable harm.
 >
-> The first arpeggiated chord should be executed as follows: [to-do: insert image]
+>    The first arpeggiated chord should be executed as follows: [to-do: insert image]
 >
-> The second (bar 10): [to-do: insert image]
+>    The second (bar 10): [to-do: insert image]
 >
-> The difference in the execution of these arpeggiated chords is due partly to their different durations, and partly to the different ways their notes sound together in the two hands. The necessity of striking with one hand after the other in the bar 1 results from the poverty of sound which would arise from an execution similar to that in bar 10, because the top voice only doubles the bass, three octaves higher.
+>    The difference in the execution of these arpeggiated chords is due partly to their different durations, and partly to the different ways their notes sound together in the two hands. The necessity of striking with one hand after the other in the bar 1 results from the poverty of sound which would arise from an execution similar to that in bar 10, because the top voice only doubles the bass, three octaves higher.
 
 ### Beethoven
 
 > The rhythmic accent is equal on all beats. It occurs this way in passages that proceed scalewise. To achieve the necessary legato, the finger does not leave the first note of each group until the fourth note is to be struck. It goes without saying that, with students, this study must be practiced very slowly at first.
 
 ## No. 2, E minor
-gg
+
 Original 2 · Bülow 50: 19 · Bülow 60: 23 · Beethoven 21: 2
 
 ### Bülow 50
