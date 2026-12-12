@@ -1,0 +1,86 @@
+original,key,bulow_50,bulow_60,beethoven_21,first_edition_tempo
+1,C major,1,1,1,Allegro
+2,E minor,19,23,2,Presto
+3,D major,6,7,3,Moderato
+4,C minor,22,27,4,Con moto
+5,C major,,25,5,Allegro moderato
+6,A minor,,5,6,vivace
+7,B♭ major,,9,7,Più tosto mod.
+8,G minor,,,8,Allegro
+9,G major,18,22,9,Allegro moderato
+10,B minor,,16,,Moderato
+11,B major,12,15,,Lento
+12,A minor,3,3,12,Moderato espressivo
+13,A major,4,4,13,Spiritoso
+14,D minor,,,,Moderato
+15,E♭ major,,30,15,Maëstoso
+16,F minor,7,8,16,Moderato con espressione
+17,F major,,,,Grazioso con delicatezza
+18,D minor,15,19,18,Allegro
+19,D major,,,,Allegro con brio
+20,E minor,2,2,,Con moto
+21,G major,20,24,21,Allegro moderato
+22,F♯ minor,5,6,,Allegro moderato
+23,A major,29,37,23,Con brio
+24,D minor,14,18,24,Con moto
+25,F major,,,,Andante cantabile sostenuto
+26,B major,,,,Moderato
+27,A♭ major,,,27,Vivacissimo
+28,C minor,9,11,,Moderato
+29,C major,21,26,29,Presto
+30,B♭ minor,,44,30,Moderato con espressione
+31,B♭ major,41,51,,Allegro
+32,D minor,31,39,,Più tosto presto
+33,D major,13,17,,Vivace
+34,F minor,34,43,,Tempo agitato
+35,F major,,34,,Moderato
+36,G minor,17,21,,Allegro agitato
+37,B♭ major,33,42,,Prestissimo
+38,E♭ minor,,31,,Moderato
+39,E♭ major,,,,Spiritoso assai
+40,E minor,48,58,,Allegro comodo
+41,E major,46,56,41,Aria moderato
+42,C minor,38,48,,Allegro moderato ma energico
+43,C major,8,10,,Allegro brillante
+44,C minor,,,,Allegro moderato
+45,E♭ major,,,,Grazioso
+46,A minor,,,,Moderato
+47,A major,,40,,Allegro
+48,F major,,,,Moderato
+49,D minor,32,41,,Allegro spiritoso
+50,B♭ major,40,50,,Con moto
+51,F minor,10,13,,Allegro non troppo
+52,F major,,,,Presto
+53,A minor,,,,Moderato con espressione
+54,C major,26,33,,con brio
+55,B minor,35,45,,Molto agitato
+56,D major,16,20,,Allegro
+57,G minor,,,,Moderato espressivo
+58,G major,23,28,,Allegro non tanto
+59,C minor,,,,Presto
+60,C major,,,,Moderato assai
+61,F♯ minor,37,47,,Allegro Commodo
+62,A major,30,38,,Allegro Spiritoso
+63,G minor,24,29,,Vivace
+64,B♭ major,25,32,,Maestoso energico
+65,E minor,27,35,,Allegro assai
+66,E major,,,,Allegro Moderato
+67,F minor,47,57,,Moto Agitato
+68,F major,11,14,,Andante
+69,D minor,36,46,,Allegro Strepitoso
+70,B♭ major,42,52,,Scherzando
+71,C♯ minor,,,,Moderato e Sostenuto
+72,A♭ major,,,,Allegro non tanto
+73,B♭ major,39,49,,Allegro
+74,G minor,,,,Moderato
+75,G major,,,,Andante con moto
+76,A minor,28,36,,Moderato assai
+77,D major,43,53,,Andante Maestoso ed espresivo [sic]
+78,G major,44,54,,Allegro Spiritoso
+79,C major,,,,Allegro Scherzando
+80,B♭ minor,45,55,,Moderato espresivo [sic]
+81,F♯ major,,,,Moderato assai
+82,E♭ minor,,,,Moderato
+83,E♭ major,49,59,,Con moto
+84,C major,50,60,,Moderato assai
+88,C major,,12,,Allegrissimo
