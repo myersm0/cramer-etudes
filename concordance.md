@@ -35,7 +35,7 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 27 | 1 | A♭ major | Vivacissimo | – | – | 27 | |
 | 28 | 1 | C minor | Moderato | 9 | 11 | – | |
 | 29 | 1 | C major | Presto | 21 | 26 | 29 | Bülow: Allegretto |
-| 30 | 1 | B♭ minor (?) | Moderato con espressione | – | 44 | 30 | Bülow: Andante espressivo |
+| 30 | 1 | B♭ minor | Moderato con espressione | – | 44 | 30 | Bülow: Andante espressivo |
 | 31 | 1 | B♭ major | Allegro | 41 | 51 | – | |
 | 32 | 1 | D minor | Piu tosto presto | 31 | 39 | – | Bülow: Presto |
 | 33 | 1 | D major | Vivace | 13 | 17 | – | |
@@ -76,20 +76,20 @@ Kann's edition of Beethoven's 21 keeps the original numbers, so its column repea
 | 68 | 2 | F major | Andante | 11 | 14 | – | |
 | 69 | 2 | D minor | Allegro Strepitoso | 36 | 46 | – | |
 | 70 | 2 | B♭ major | Scherzando | 42 | 52 | – | |
-| 71 | 2 | C♯ minor or E major (?) | Moderato e Sostenuto | – | – | – | |
+| 71 | 2 | C♯ minor | Moderato e Sostenuto | – | – | – | |
 | 72 | 2 | A♭ major | Allegro non tanto | – | – | – | |
 | 73 | 2 | B♭ major | Allegro | 39 | 49 | – | |
-| 74 | 2 | B♭ major or G minor (?) | Moderato | – | – | – | |
+| 74 | 2 | G minor | Moderato | – | – | – | |
 | 75 | 2 | G major | Andante con moto | – | – | – | |
 | 76 | 2 | A minor | Moderato assai | 28 | 36 | – | |
 | 77 | 2 | D major | Andante Maestoso ed espresivo [sic] | 43 | 53 | – | |
 | 78 | 2 | G major | Allegro Spiritoso | 44 | 54 | – | Bülow: Allegro con spirito |
 | 79 | 2 | C major | Allegro Scherzando | – | – | – | |
-| 80 | 2 | B♭ minor (?) | Moderato espresivo [sic] | 45 | 55 | – | |
-| 81 | 2 | F♯ major (?) | Moderato assai | – | – | – | |
-| 82 | 2 | E♭ minor (?) | Moderato | – | – | – | |
+| 80 | 2 | B♭ minor | Moderato espresivo [sic] | 45 | 55 | – | |
+| 81 | 2 | F♯ major | Moderato assai | – | – | – | |
+| 82 | 2 | E♭ minor | Moderato | – | – | – | |
 | 83 | 2 | E♭ major | Con moto | 49 | 59 | – | Bülow: Allegro |
-| 84 | 2 | A minor (?) | Moderato assai | 50 | 60 | – | |
+| 84 | 2 | C major  | Moderato assai | 50 | 60 | – | |
 | 88 | Op. 81 | C major | Allegrissimo | – | 12 | – | |
 
 ## Bülow 60, in its own order
@@ -128,7 +128,7 @@ Keys come from the table of contents of the Curci edition (rev. Longo), which sh
 | 28 | G major | 58 | 23 |
 | 29 | G minor | 63 | 24 |
 | 30 | E♭ major | 15 | – |
-| 31 | E♭ minor (?) | 38 | – |
+| 31 | E♭ minor | 38 | – |
 | 32 | B♭ major | 64 | 25 |
 | 33 | C major | 54 | 26 |
 | 34 | F major | 35 | – |
@@ -141,7 +141,7 @@ Keys come from the table of contents of the Curci edition (rev. Longo), which sh
 | 41 | D minor | 49 | 32 |
 | 42 | B♭ major | 37 | 33 |
 | 43 | F minor | 34 | 34 |
-| 44 | B♭ minor (?) | 30 | – |
+| 44 | B♭ minor | 30 | – |
 | 45 | B minor | 55 | 35 |
 | 46 | D minor | 69 | 36 |
 | 47 | F♯ minor | 61 | 37 |
@@ -152,9 +152,9 @@ Keys come from the table of contents of the Curci edition (rev. Longo), which sh
 | 52 | B♭ major | 70 | 42 |
 | 53 | D major | 77 | 43 |
 | 54 | G major | 78 | 44 |
-| 55 | B♭ minor (?) | 80 | 45 |
+| 55 | B♭ minor | 80 | 45 |
 | 56 | E major | 41 | 46 |
 | 57 | F minor | 67 | 47 |
 | 58 | E minor | 40 | 48 |
 | 59 | E♭ major | 83 | 49 |
-| 60 | A minor (?) | 84 | 50 |
+| 60 | C major | 84 | 50 |
