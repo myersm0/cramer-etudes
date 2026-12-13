@@ -40,7 +40,7 @@ Note: Bülow's 9, 10 and 17 are Nos. 28, 51 and 36 in the original numbering.
 
 ### Beethoven
 
-> Again, the rhythmic accent is to be given evenly on the first note of each triplet. In the four opening bars the thumb holds down the root, so that the broken triad, like all the broken chords, comes through clearly. The triplet figure in the left hand is to be treated the same way, to achieve legato.
+> Again, the rhythmic accent is to be given evenly on the first note of each triplet. In the four opening bars the thumb holds down the root [[_Grundton_](https://musikwissenschaften.de/lexikon/g/grundton/grundton-1802)], so that the broken triad, like all the broken chords, comes through clearly. The triplet figure in the left hand is to be treated the same way, to achieve legato.
 
 ## No. 3, D major (Bülow: D♭ major)
 
