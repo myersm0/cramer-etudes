@@ -18,7 +18,7 @@ Bülow 50: 1 · Bülow 60: 1
 
 Bülow 50: 19 · Bülow 60: 23
 
-> Again, the rhythmic accent is to be given evenly on the first note of each triplet. In the four opening bars the thumb holds down the root [[_Grundton_](https://musikwissenschaften.de/lexikon/g/grundton/grundton-1802)], so that the broken triad, like all the broken chords, comes through clearly. The triplet figure in the left hand is to be treated the same way, to achieve legato.
+> Again, the rhythmic accent is to be given evenly on the first note of each triplet. In the four opening bars the thumb holds down the root [[_Grundton_](https://musikwissenschaften.de/lexikon/g/grundton/grundton-1802)], so that the broken triad, like all the broken chords, comes through clearly. The triplet figure in the left hand is to be treated the same way, to achieve legato. Beethoven.
 
 ## No. 3, D major (Bülow: D♭ major)
 

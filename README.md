@@ -7,15 +7,15 @@ I'm fond of Bülow's edition of 50 selected études, and I use it as my main pla
 1. Sometimes I want to cross-check Bülow's heavily edited score against the first edition, which is numbered differently.
 2. Sometimes I want to play études that are not among Bülow's selected 50, which means I have to turn to a different edition with different numbering.
 
-So I've put together a [concordance table](concordance.md) of all the Cramer études, along with notes from the various public domain editions, in English. This is primarily for my own use but I expect others may find it useful too.
+So I've put together a [concordance table](concordance.md) of all the Cramer études, along with notes from the various public domain editions, in English.
 
 This is a work in progress.
 
 ## Bülow's annotations in English
 
-For Bülow's notes on each étude, I recommend the Schirmer edition of the 50, translated by Albert R. Parsons and B. Boekelman and revised by Theodore Baker. There is a clear scan of it [on archive.org](https://archive.org/details/jeanbaptistecram0000unse) ([PDF](https://archive.org/download/jeanbaptistecram0000unse/jeanbaptistecram0000unse.pdf)). To find an étude in it, look up its Bülow 50 number in my [concordance](concordance.md).
+For Bülow's notes on each étude, I recommend the Schirmer edition of the 50, translated by Albert R. Parsons and B. Boekelman, revised by Theodore Baker. There's a clear scan of it [on archive.org](https://archive.org/details/jeanbaptistecram0000unse) ([PDF](https://archive.org/download/jeanbaptistecram0000unse/jeanbaptistecram0000unse.pdf)). To find an étude in it, look up its Bülow 50 number in my [concordance](concordance.md).
 
-My original plan was to translate Bülow's notes myself, because the English versions I had found were dated, sometimes inaccurate, and hard to read in poor scans. This one from archive.org is satisfactory, though, so I'm now concentrating just on [Beethoven's annotations](beethoven.md) instead.
+My original plan was to translate Bülow's notes myself, because the English versions I had found were dated and sometimes inaccurate, with poor scan quality that was painful to read. This one from archive.org is satisfactory, though, so I'm now concentrating just on [Beethoven's annotations](annotations.md) instead.
 
 The Schirmer edition doesn't include the ten études that Bülow added for the 60. An English version of those is in the B. F. Wood edition, also [on archive.org](https://archive.org/details/sixtyselectedpia00cram).
 
