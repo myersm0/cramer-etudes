@@ -3,7 +3,7 @@
 The editors' annotations to each étude, translated from the German by me, Michael Myers. The editions themselves are in the public domain; these translations are my own work and are licensed with the rest of this repository (CC-BY-SA 4.0). Full citations are in the [README](README.md#sources).
 
 My two main goals in translating are, in order of priority:
-1. To to preserve as much semantic information from the original material as I can.
+1. To preserve as much semantic information from the original material as I can.
 2. To write readable English for modern readers.
 
 Translations may be subject to change over time as I work through these.
@@ -22,7 +22,7 @@ Original 1 · Bülow 50: 1 · Bülow 60: 1 · Beethoven 21: 1
 >
 >    The second (bar 10): [to-do: insert image]
 >
->    The difference in the execution of these arpeggiated chords is due partly to their different durations, and partly to the different ways their notes sound together in the two hands. The necessity of striking with one hand after the other in the bar 1 results from the poverty of sound which would arise from an execution similar to that in bar 10, because the top voice only doubles the bass, three octaves higher.
+>    The difference in the execution of these arpeggiated chords is due partly to their different durations, and partly to the different ways their notes sound together in the two hands. The necessity of striking with one hand after the other in bar 1 results from the poverty of sound which would arise from an execution similar to that in bar 10, because the top voice only doubles the bass, three octaves higher.
 
 ### Beethoven
 
@@ -48,9 +48,7 @@ Original 3 · Bülow 50: 6 · Bülow 60: 7 · Beethoven 21: 3
 
 ### Bülow
 
-> 1. The seeming insignificance of the role assigned to the left hand in this étude should not tempt one into believing it exempt from the prescription given in No. 1 for studying hands separately. On the contrary, applying it will, precisely here, stimulate musical interest in the piece and thereby indirectly benefit the playing of the right hand.
->
-> 2. A partial change to Cramer's fingering (which at first sight may perhaps seem convenient) seemed necessary to the editor (as in many other places), in order to give the neglected "fourth" finger every possible opportunity for individual development. A model hand position depends essentially on this emancipation of the fourth finger.
+*Not yet translated.*
 
 ### Beethoven
 
@@ -74,7 +72,9 @@ Original 12 · Bülow 50: 3 · Bülow 60: 3 · Beethoven 21: 12
 
 ### Bülow
 
-*Not yet translated.*
+> 1. The seeming insignificance of the role assigned to the left hand in this étude should not tempt one into believing it exempt from the prescription given in No. 1 for studying hands separately. On the contrary, applying it will, precisely here, stimulate musical interest in the piece and thereby indirectly benefit the playing of the right hand.
+>
+> 2. A partial change to Cramer's fingering (which at first sight may perhaps seem convenient) seemed necessary to the editor (as in many other places), in order to give the neglected "fourth" finger every possible opportunity for individual development. A model hand position depends essentially on this emancipation of the fourth finger.
 
 ### Beethoven
 
