@@ -84,6 +84,10 @@ Longo's own changes are these. He reworked the phrasing, which he found careless
 
 The 60 sometimes changes an étude's key as well as its numbering, fingering and phrasing. Cappelli's example is original No. 3, transposed from D to D♭ major (Bülow 60 No. 7). The Bülow 50 has the same transposition (its No. 6). Longo attributes it to simplifying the fingering and the legato technique. Cappelli also notes that the Bülow 60 marks this étude ♩ = 100 where the first edition has ♪ = 100. She considers the first edition's mark more plausible, since the étude is marked Moderato and the right hand moves in sixteenths.
 
+## Bülow 60: where the ten extra études came from
+
+In his preface to the third edition, as given in English in the B. F. Wood edition, Bülow says competent judges had pointed out gaps in the 50, and that the ten additions are meant to complete the technical course. He chose them with the help of Carl Eschmann-Dumur of Lausanne, who also contributed to small additions in the notes to the original 50 and to corrections of the fingering. The preface says all ten come from the original 84, but one of them, Bülow 60 No. 12, is No. 88, from Op. 81.
+
 ## Knorr: preface
 
 Knorr's edition is one of those Bülow says he wrote his own in reaction to. Book 1 has the first 21 études in their original order. Book 2 has a selection of the rest; the scan reads "the remaining 67," which doesn't square with a total of 84.
@@ -128,7 +132,7 @@ Henselt wrote a second-piano part to the Cramer études. The first piano plays C
 
 ## Open questions
 
-- How does the Bülow 60 differ from the 50, in selection, order and fingering? And how much of the Curci text is Bülow's, rather than Longo's?
+- How does the Bülow 60 differ from the 50 in fingering? And how much of the Curci text is Bülow's, rather than Longo's?
 - What exactly does Longo mean by Bülow's "rigid system of finger alternation"?
 - Did Bülow actually keep Cramer's metronome marks unchanged, as his preface claims?
 - How many études are in Knorr's Book 2?
